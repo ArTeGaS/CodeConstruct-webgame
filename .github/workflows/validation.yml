@@ -27,7 +27,17 @@ jobs:
           node-version: "20"
 
       - name: Validate Browser Script Syntax
-        run: node --check script.js
+        run: |
+          node --check script.js
+          node --check engine.js
+          node --check catalog.js
+          node --check syntax.js
+          node --check tests/browser.cjs
+
+      - name: Check puzzle answers, examples and extra blocks
+        run: |
+          node tests/puzzles.cjs
+          python tests/verify.py
 
       - name: Validate Python Syntax
         run: python -m py_compile test.py
