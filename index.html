@@ -7,14 +7,14 @@
   <title>CodeConstruct · Основи Python</title>
   <meta name="description" content="Складай Python-програми з рядків коду. 42 завдання від першого привітання до рекурсії. У кожному наборі є 10 зайвих блоків.">
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
   <script defer src="tasks-data.js"></script>
   <script defer src="all-lines-data.js"></script>
   <script defer src="task-examples-data.js"></script>
   <script defer src="syntax.js"></script>
   <script defer src="engine.js"></script>
   <script defer src="catalog.js"></script>
-  <script defer src="script.js?v=2"></script>
+  <script defer src="script.js?v=3"></script>
 </head>
 <body>
   <a class="skip" href="#workspace">Перейти до вправи</a>
@@ -53,6 +53,7 @@
         </div>
         <div class="progress-text"><span id="done-text">Виконано 0 з 42</span><strong id="percent">0%</strong></div>
         <progress id="progress" max="42" value="0" aria-label="Виконані завдання"></progress>
+        <button type="button" id="reset-progress" class="quiet" aria-haspopup="dialog" disabled><i data-icon="refresh"></i>Скинути прогрес</button>
         <div id="search-wrap" hidden>
           <input id="query" type="search" autocomplete="off" placeholder="Назва, номер або #96" aria-label="Назва, номер або старий номер зі знаком решітки" maxlength="70">
         </div>
